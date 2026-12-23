@@ -1,0 +1,5 @@
+data/
+*.keras
+*.npy
+*.zip
+.ipynb_checkpoints/

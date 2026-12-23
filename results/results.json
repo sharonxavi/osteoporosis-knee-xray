@@ -1,0 +1,214 @@
+{
+  "data": {
+    "images": 2186,
+    "different_xrays": 479,
+    "with_conflicting_labels": 69,
+    "used": 410,
+    "per_class": {
+      "normal": 176,
+      "osteopenia": 86,
+      "osteoporosis": 148
+    }
+  },
+  "old_way": {
+    "test_images_seen_in_training": 1.0,
+    "macro_auc": {
+      "Elastic net": 0.9261,
+      "Random forest": 0.9734,
+      "GAM": 0.8798,
+      "ConvNeXt + Transformer": 0.9492
+    }
+  },
+  "honest": {
+    "Image shape only": {
+      "macro_auc": 0.8711,
+      "balanced_accuracy": 0.7628,
+      "recall": [
+        0.5966,
+        0.9419,
+        0.75
+      ],
+      "macro_auc_95": [
+        0.8446,
+        0.895
+      ],
+      "auc_per_class": [
+        0.7961,
+        0.9868,
+        0.8306
+      ]
+    },
+    "Elastic net": {
+      "macro_auc": 0.8769,
+      "balanced_accuracy": 0.7732,
+      "recall": [
+        0.6818,
+        0.9419,
+        0.6959
+      ],
+      "macro_auc_95": [
+        0.8492,
+        0.9024
+      ],
+      "auc_per_class": [
+        0.8613,
+        0.9369,
+        0.8326
+      ]
+    },
+    "Random forest": {
+      "macro_auc": 0.8775,
+      "balanced_accuracy": 0.7753,
+      "recall": [
+        0.6591,
+        0.9302,
+        0.7365
+      ],
+      "macro_auc_95": [
+        0.8501,
+        0.903
+      ],
+      "auc_per_class": [
+        0.853,
+        0.9447,
+        0.8349
+      ]
+    },
+    "GAM": {
+      "macro_auc": 0.8788,
+      "balanced_accuracy": 0.7646,
+      "recall": [
+        0.6591,
+        0.9186,
+        0.7162
+      ],
+      "macro_auc_95": [
+        0.8515,
+        0.9049
+      ],
+      "auc_per_class": [
+        0.8634,
+        0.9413,
+        0.8319
+      ]
+    },
+    "ConvNeXt + Transformer": {
+      "macro_auc": 0.882,
+      "balanced_accuracy": 0.7761,
+      "recall": [
+        0.6705,
+        0.8605,
+        0.7973
+      ],
+      "macro_auc_95": [
+        0.8545,
+        0.9087
+      ],
+      "auc_per_class": [
+        0.8648,
+        0.9421,
+        0.8392
+      ]
+    }
+  },
+  "hybrid_minus_shape_95": [
+    -0.0152,
+    0.0369
+  ],
+  "by_source": {
+    "small collection": {
+      "Image shape only": {
+        "xrays": 107,
+        "balanced_accuracy": 0.5022,
+        "recall": [
+          0.0,
+          0.875,
+          0.6316
+        ]
+      },
+      "Elastic net": {
+        "xrays": 107,
+        "balanced_accuracy": 0.4712,
+        "recall": [
+          0.069,
+          0.95,
+          0.3947
+        ]
+      },
+      "Random forest": {
+        "xrays": 107,
+        "balanced_accuracy": 0.5289,
+        "recall": [
+          0.1379,
+          0.975,
+          0.4737
+        ]
+      },
+      "GAM": {
+        "xrays": 107,
+        "balanced_accuracy": 0.4951,
+        "recall": [
+          0.1379,
+          0.9,
+          0.4474
+        ]
+      },
+      "ConvNeXt + Transformer": {
+        "xrays": 107,
+        "balanced_accuracy": 0.4676,
+        "recall": [
+          0.2069,
+          0.775,
+          0.4211
+        ]
+      }
+    },
+    "large collection": {
+      "Image shape only": {
+        "xrays": 303,
+        "balanced_accuracy": 0.8351,
+        "recall": [
+          0.7143,
+          1.0,
+          0.7909
+        ]
+      },
+      "Elastic net": {
+        "xrays": 303,
+        "balanced_accuracy": 0.8458,
+        "recall": [
+          0.8027,
+          0.9348,
+          0.8
+        ]
+      },
+      "Random forest": {
+        "xrays": 303,
+        "balanced_accuracy": 0.8268,
+        "recall": [
+          0.7619,
+          0.8913,
+          0.8273
+        ]
+      },
+      "GAM": {
+        "xrays": 303,
+        "balanced_accuracy": 0.8353,
+        "recall": [
+          0.7619,
+          0.9348,
+          0.8091
+        ]
+      },
+      "ConvNeXt + Transformer": {
+        "xrays": 303,
+        "balanced_accuracy": 0.8747,
+        "recall": [
+          0.7619,
+          0.9348,
+          0.9273
+        ]
+      }
+    }
+  }
+}
